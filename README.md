@@ -1,4 +1,4 @@
-Hi, I’m @AnDeRzEaSy
+Hi, I’m @Zeasy
 I’m interested in coding and hacking 
 I’m currently learning ethical hacking
 
